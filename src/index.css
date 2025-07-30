@@ -6,7 +6,7 @@
 }
 
 @theme {
-  --color-*: initial;
+  /* --color-*: initial; */
   --color-lighter: white;
   --color-light: #3282b8;
   --color-dark: #0f4c75;
@@ -14,5 +14,9 @@
 }
 
 body {
-  background-color: rgb(65, 64, 64);
+  background-color: rgb(59, 71, 69);
+}
+
+.titleContainer {
+  background-color: rgb(170, 179, 179);
 }
