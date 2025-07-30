@@ -2,7 +2,7 @@ import Input from "./input";
 
 export default function Experience() {
   return (
-    <div className=" grid gap-1 grid-cols-2  text-2xl">
+    <div className=" grid gap-1 grid-cols-2  ">
       <Input
         className={"col-span-2"}
         type={"text"}

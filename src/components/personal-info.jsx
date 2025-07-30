@@ -2,7 +2,7 @@ import Input from "./input";
 
 export default function PersonalInfo() {
   return (
-    <div className=" grid gap-1 grid-cols-2  text-2xl">
+    <div className=" grid gap-1 grid-cols-2 ">
       <Input
         type={"text"}
         name={"firstName"}
