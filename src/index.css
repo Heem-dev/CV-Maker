@@ -26,11 +26,22 @@ body {
 
   flex-direction: row;
   justify-content: center;
-  /* max width is 100% so make new row if reached */
   flex-wrap: wrap;
   width: 100%;
 
   gap: 0.5rem;
+}
 
-  /* flex-wrap: wrap; */
+.a4Page {
+  width: 180mm;
+  height: 267mm;
+  padding: 3rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+  background-color: #fdfdfa;
+
+  border: 1px solid #ddd;
+  transform-origin: top;
+
+  scale: 0.8;
 }
