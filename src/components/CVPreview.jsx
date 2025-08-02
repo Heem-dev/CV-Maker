@@ -1,8 +1,8 @@
 export default function CVPreview({ formData }) {
   return (
-    <div className="a4Page">
+    <div className="a4Page scale-[0.4] sm:scale-[0.7]">
       <div className="personalInfo">
-        <h1 className="text-4xl font-bold mb-2">
+        <h1 className="text-5xl font-bold mb-2">
           {formData.firstName} {formData.lastName}
         </h1>
         <div className="text-gray-600">
@@ -13,7 +13,7 @@ export default function CVPreview({ formData }) {
       </div>
 
       <div className="education mt-6">
-        <h2 className="text-2xl font-bold mb-2">Education</h2>
+        <h2 className="text-4xl font-bold mb-2">Education</h2>
         <div>
           <h3 className="text-xl font-semibold">{formData.school}</h3>
           <p className="text-gray-600">{formData.major}</p>
@@ -24,7 +24,7 @@ export default function CVPreview({ formData }) {
       </div>
 
       <div className="experience mt-6">
-        <h2 className="text-2xl font-bold mb-2">Experience</h2>
+        <h2 className="text-4xl font-bold mb-2">Experience</h2>
         <div>
           <h3 className="text-xl font-semibold">{formData.position}</h3>
           <p className="font-medium">{formData.company}</p>

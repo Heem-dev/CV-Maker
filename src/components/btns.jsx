@@ -1,20 +1,24 @@
-export default function ButtonsSection() {
+export default function ButtonsSection({ onReset, onLoadExample }) {
+  const handlePrint = () => {
+    window.print();
+  };
+
   return (
     <div className="btns">
       <button
-        name="loadExample"
-        className="bg-amber-500 text-white  p-2 border-2 border-darker rounded-[16px] cursor-pointer"
+        onClick={onLoadExample}
+        className="bg-amber-500 text-white p-2 border-2 border-darker rounded-[16px] cursor-pointer"
       >
         Load Example
       </button>
       <button
-        name="resetBtn"
+        onClick={onReset}
         className="bg-red-500 text-white border-2 border-darker rounded-[16px] p-2 cursor-pointer"
       >
         Reset
       </button>
       <button
-        name="printBtn"
+        onClick={handlePrint}
         className="bg-green-400 text-white border-2 border-darker rounded-[16px] p-2 cursor-pointer"
       >
         Print CV

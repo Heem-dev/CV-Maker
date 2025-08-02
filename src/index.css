@@ -6,7 +6,6 @@
 }
 
 @theme {
-  /* --color-*: initial; */
   --color-lighter: white;
   --color-light: #3282b8;
   --color-dark: #0f4c75;
@@ -35,13 +34,34 @@ body {
 .a4Page {
   width: 180mm;
   height: 267mm;
-  padding: 3rem;
+  padding: 2rem;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
   box-sizing: border-box;
   background-color: #fdfdfa;
-
   border: 1px solid #ddd;
   transform-origin: top;
+}
 
-  scale: 0.8;
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .a4Page,
+  .a4Page * {
+    visibility: visible;
+  }
+
+  .a4Page {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 210mm;
+    height: 297mm;
+    padding: 20mm;
+    box-shadow: none;
+    border: none;
+    scale: 1;
+    background: none;
+  }
 }
